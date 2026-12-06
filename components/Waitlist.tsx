@@ -2,6 +2,7 @@
 
 import { AnimatePresence, motion } from "motion/react";
 import { useEffect, useState, type FormEvent } from "react";
+import { AppStoreButton } from "./AppStore";
 import { Doodle, type DoodleKind } from "./Doodles";
 import styles from "./Waitlist.module.css";
 
@@ -134,14 +135,16 @@ export function WaitlistCard() {
       <span className={styles.stamp} aria-hidden>
         <Doodle kind="sprout" size={34} />
       </span>
-      <h2 className="section-title">Get early access.</h2>
+      <h2 className="section-title">Get Etonia.</h2>
       <p className={styles.sub}>
-        Leave your email for a priority invite, and follow{" "}
+        Free on the App Store for iPad and iPhone. Follow{" "}
         <a href="https://www.instagram.com/etoniaaa/" target="_blank" rel="noopener noreferrer">
           @etoniaaa
         </a>{" "}
         for Tonia's adventures.
       </p>
+      <AppStoreButton />
+      <p className={styles.sub}>On Android? Leave your email and Tonia will write to you when it lands.</p>
       <WaitlistForm source="etonia_io_footer" />
     </div>
   );

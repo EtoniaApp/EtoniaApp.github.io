@@ -21,7 +21,7 @@ const newsreader = localFont({
 
 const title = "Etonia — Handwritten notes that think with you";
 const description =
-  "Etonia is a handwriting notebook for iPad, iPhone and Android. Every note-taking feature is free with no ads, with AI that plots and writes on your page and a Study Desk tutor that teaches from your own notes.";
+  "Etonia is a handwriting notebook for iPad and iPhone, with Android on the way. Every note-taking feature is free with no ads, with AI that plots and writes on your page and a Study Desk tutor that teaches from your own notes.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://etonia.io"),

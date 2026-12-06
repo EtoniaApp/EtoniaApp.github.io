@@ -1,5 +1,6 @@
 "use client";
 
+import { AppStoreButton } from "./AppStore";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import styles from "./Nav.module.css";
@@ -66,9 +67,7 @@ export function Nav() {
               <circle cx="17.5" cy="6.5" r="0.6" fill="currentColor" />
             </svg>
           </a>
-          <Link href="/#waitlist" className="btn btn-primary btn-sm" onClick={() => setOpen(false)}>
-            Join waitlist
-          </Link>
+          <AppStoreButton small />
           <button
             type="button"
             className={styles.burger}

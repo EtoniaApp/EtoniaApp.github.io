@@ -352,3 +352,24 @@ h2.section-title {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* App Store download button: two lines, a touch taller than .btn */
+.btn-store {
+  height: 56px;
+  padding: 0 22px 0 18px;
+  gap: 10px;
+}
+
+.btn-store-label {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-size: 18px;
+  line-height: 1.05;
+}
+
+.btn-store-label small {
+  font-size: 11.5px;
+  font-weight: 500;
+  opacity: 0.85;
+}

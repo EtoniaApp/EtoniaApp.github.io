@@ -2,7 +2,8 @@ import screens from "@/lib/screens.json";
 import { AiPlot, LinkedReading } from "@/components/AiShowcase";
 import { StudyDesk } from "@/components/StudyDesk";
 import { Pricing } from "@/components/Pricing";
-import { WaitlistCard, WaitlistForm } from "@/components/Waitlist";
+import { WaitlistCard } from "@/components/Waitlist";
+import { AppStoreButton } from "@/components/AppStore";
 import { Reveal, Scribble } from "@/components/Reveal";
 import { Doodle, type DoodleKind } from "@/components/Doodles";
 import styles from "./home.module.css";
@@ -32,7 +33,7 @@ export default function Home() {
           <div className={styles.heroCopy}>
             <Reveal>
               <span className={styles.platform}>
-                <span className={styles.dot} /> Coming soon to iPad, iPhone &amp; Android
+                <span className={styles.dot} /> Now on the App Store for iPad &amp; iPhone · Android soon
               </span>
             </Reveal>
             <Reveal delay={0.05}>
@@ -48,7 +49,10 @@ export default function Home() {
             </Reveal>
             <Reveal delay={0.18}>
               <div className={styles.heroForm}>
-                <WaitlistForm source="etonia_io_hero" />
+                <AppStoreButton />
+                <a href="#waitlist" className={styles.android}>
+                  On Android? Join the waitlist
+                </a>
               </div>
             </Reveal>
             <Reveal delay={0.24}>

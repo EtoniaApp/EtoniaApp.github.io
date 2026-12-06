@@ -116,7 +116,8 @@ const TOUR: Stop[] = [
     loop: "attend",
     onTheWay: "Last stop!",
     lines: [
-      "That's the tour! Leave your email and I'll write to you when Etonia opens.",
+      "That's the tour! Etonia is free on the App Store for iPad and iPhone.",
+      "On Android? Leave your email and I'll write to you when it's ready.",
       "I'll be waiting right here with my pencil.",
     ],
   },
