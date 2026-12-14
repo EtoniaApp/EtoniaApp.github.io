@@ -9,6 +9,7 @@
     "assets": "python scripts/build_assets.py"
   },
   "dependencies": {
+    "@supabase/supabase-js": "^2.120.0",
     "marked": "18.3.0",
     "motion": "14.14.0",
     "next": "16.4.6",
